@@ -1,2 +1,7 @@
 # Dataset
 /20_newsgroup/
+glove*.txt
+
+# Compressed Files
+*.tar.gz
+*.zip

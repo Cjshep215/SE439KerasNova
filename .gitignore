@@ -1,2 +1,5 @@
 # Dataset
 /keras_cache/
+
+# Compressed Files
+*.tar.gz
