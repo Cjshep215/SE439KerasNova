@@ -1,0 +1,6 @@
+/work/classtmp/cjshep/439_keras/ImageCaption/main.py:145: SyntaxWarning: invalid escape sequence '\]'
+  strip_chars = "!\"#$%&'()*+,-./:;<=>?@[\]^_`{|}~"
+Traceback (most recent call last):
+  File "/work/classtmp/cjshep/439_keras/ImageCaption/main.py", line 6, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
