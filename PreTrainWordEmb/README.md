@@ -25,5 +25,5 @@ URL: https://keras.io/examples/nlp/pretrained_word_embeddings/
 
 ## Run Model Using Slurm
 ```bash
-!sbatch textclass.sh
+!sbatch wordemb.sh
 ```

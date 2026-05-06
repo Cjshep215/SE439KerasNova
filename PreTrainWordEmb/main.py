@@ -9,6 +9,10 @@ import tensorflow.data as tf_data
 import keras
 from keras import layers
 
+WORKDIR = "/work/classtmp/cjshep/439_keras/PreTrainWordEmb/"
+EPOCHS = 5
+BATCH_SIZE = 32
+
 ## Check Data
 # '''
 data_dir = pathlib.Path("/work/classtmp/cjshep/439_keras/PreTrainWordEmb/20_newsgroup")
@@ -65,7 +69,7 @@ val_labels = labels[-num_validation_samples:]
 # '''
 
 ## Vocabulary Index
-'''
+# '''
 vectorizer = layers.TextVectorization(max_tokens=20000, output_sequence_length=200)
 text_ds = tf_data.Dataset.from_tensor_slices(train_samples).batch(128)
 vectorizer.adapt(text_ds)
@@ -83,7 +87,7 @@ test = ["the", "cat", "sat", "on", "the", "mat"]
 # '''
 
 ## Load Word Embeddings
-'''
+# '''
 path_to_glove_file = "glove.6B.100d.txt"
 
 embeddings_index = {}
@@ -125,7 +129,7 @@ embedding_layer.set_weights([embedding_matrix])
 # '''
 
 ## Build Model
-'''
+# '''
 int_sequences_input = keras.Input(shape=(None,), dtype="int32")
 embedded_sequences = embedding_layer(int_sequences_input)
 x = layers.Conv1D(128, 5, activation="relu")(embedded_sequences)
@@ -142,7 +146,7 @@ model.summary()
 # '''
 
 ## Train Model
-'''
+# '''
 x_train = vectorizer(np.array([[s] for s in train_samples])).numpy()
 x_val = vectorizer(np.array([[s] for s in val_samples])).numpy()
 
@@ -152,12 +156,19 @@ y_val = np.array(val_labels)
 model.compile(
     loss="sparse_categorical_crossentropy", optimizer="rmsprop", metrics=["acc"]
 )
-model.fit(x_train, y_train, batch_size=128, epochs=20, validation_data=(x_val, y_val))
+model.fit(x_train, y_train, batch_size=BATCH_SIZE, epochs=EPOCHS, validation_data=(x_val, y_val))
 
 # '''
 
+## Save Trained Model
+# '''
+model_name = WORKDIR + "Models/Trained" + str(EPOCHS) + ".keras"
+model.save(model_name)
+print("Saved Trained Model to: " + model_name)
+# '''
+
 ## Export to End-to-End Model
-'''
+# '''
 string_input = keras.Input(shape=(1,), dtype="string")
 x = vectorizer(string_input)
 preds = model(x)
@@ -170,4 +181,11 @@ probabilities = end_to_end_model(
 )
 
 print(class_names[np.argmax(probabilities[0])])
+# '''
+
+## Save End-to-End Model
+# '''
+model_name = WORKDIR + "Models/E2E" + str(EPOCHS) + ".keras"
+model.save(model_name)
+print("Saved End-to-End Model to: " + model_name)
 # '''

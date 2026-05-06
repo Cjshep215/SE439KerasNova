@@ -1,0 +1,85 @@
+2026-04-14 13:47:00.123753: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1776192437.245984 2036555 gpu_device.cc:2342] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+2026-04-14 13:47:18.451363: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Number of directories: 20
+Directory names: ['sci.electronics', 'rec.sport.baseball', 'rec.autos', 'sci.med', 'talk.politics.mideast', 'rec.motorcycles', 'comp.graphics', 'talk.politics.guns', 'comp.sys.ibm.pc.hardware', 'misc.forsale', 'comp.os.ms-windows.misc', 'talk.religion.misc', 'talk.politics.misc', 'sci.space', 'alt.atheism', 'rec.sport.hockey', 'comp.sys.mac.hardware', 'sci.crypt', 'comp.windows.x', 'soc.religion.christian']
+Number of files in comp.graphics: 1000
+Some example filenames: ['38268', '38286', '38312', '38365', '39499']
+Newsgroups: comp.graphics
+Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!noc.near.net!howland.reston.ans.net!agate!dog.ee.lbl.gov!network.ucsd.edu!usc!rpi!nason110.its.rpi.edu!mabusj
+From: mabusj@nason110.its.rpi.edu (Jasen M. Mabus)
+Subject: Looking for Brain in CAD
+Message-ID: <c285m+p@rpi.edu>
+Nntp-Posting-Host: nason110.its.rpi.edu
+Reply-To: mabusj@rpi.edu
+Organization: Rensselaer Polytechnic Institute, Troy, NY.
+Date: Thu, 29 Apr 1993 23:27:20 GMT
+Lines: 7
+
+Jasen Mabus
+RPI student
+
+	I am looking for a hman brain in any CAD (.dxf,.cad,.iges,.cgm,etc.) or picture (.gif,.jpg,.ras,etc.) format for an animation demonstration. If any has or knows of a location please reply by e-mail to mabusj@rpi.edu.
+
+Thank you in advance,
+Jasen Mabus  
+
+Processing alt.atheism, 1000 files found
+Processing comp.graphics, 1000 files found
+Processing comp.os.ms-windows.misc, 1000 files found
+Processing comp.sys.ibm.pc.hardware, 1000 files found
+Processing comp.sys.mac.hardware, 1000 files found
+Processing comp.windows.x, 1000 files found
+Processing misc.forsale, 1000 files found
+Processing rec.autos, 1000 files found
+Processing rec.motorcycles, 1000 files found
+Processing rec.sport.baseball, 1000 files found
+Processing rec.sport.hockey, 1000 files found
+Processing sci.crypt, 1000 files found
+Processing sci.electronics, 1000 files found
+Processing sci.med, 1000 files found
+Processing sci.space, 1000 files found
+Processing soc.religion.christian, 997 files found
+Processing talk.politics.guns, 1000 files found
+Processing talk.politics.mideast, 1000 files found
+Processing talk.politics.misc, 1000 files found
+Processing talk.religion.misc, 1000 files found
+Classes: ['alt.atheism', 'comp.graphics', 'comp.os.ms-windows.misc', 'comp.sys.ibm.pc.hardware', 'comp.sys.mac.hardware', 'comp.windows.x', 'misc.forsale', 'rec.autos', 'rec.motorcycles', 'rec.sport.baseball', 'rec.sport.hockey', 'sci.crypt', 'sci.electronics', 'sci.med', 'sci.space', 'soc.religion.christian', 'talk.politics.guns', 'talk.politics.mideast', 'talk.politics.misc', 'talk.religion.misc']
+Number of samples: 19997
+Found 400000 word vectors.
+Converted 17974 words (2026 misses)
+Model: "functional"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ input_layer (InputLayer)        │ (None, None)           │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ embedding (Embedding)           │ (None, None, 100)      │     2,000,200 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d (Conv1D)                 │ (None, None, 128)      │        64,128 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling1d (MaxPooling1D)    │ (None, None, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d_1 (Conv1D)               │ (None, None, 128)      │        82,048 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling1d_1 (MaxPooling1D)  │ (None, None, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv1d_2 (Conv1D)               │ (None, None, 128)      │        82,048 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ global_max_pooling1d            │ (None, 128)            │             0 │
+│ (GlobalMaxPooling1D)            │                        │               │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 128)            │        16,512 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 128)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 20)             │         2,580 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 2,247,516 (8.57 MB)
+ Trainable params: 247,316 (966.08 KB)
+ Non-trainable params: 2,000,200 (7.63 MB)
+/var/spool/slurmd/job10419068/slurm_script: line 25: 2036555 Killed                  python main.py
+[2026-04-14T13:47:25.141] error: Detected 1 oom_kill event in StepId=10419068.batch. Some of the step tasks have been OOM Killed.
