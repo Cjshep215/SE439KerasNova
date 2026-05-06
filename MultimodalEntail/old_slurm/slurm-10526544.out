@@ -1,0 +1,32 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1778031550.541673 1680212 gpu_device.cc:2342] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+Text one: According to the CDC, Paraquat is highly poisonous. Paraquat is a toxic chemical that is widely used as an herbicide (plant killer), primarily for weed and grass control. We are evaluating cases related to Parkinson's disease.  #dangerousproducts https://t.co/dWBzjYdEEA https://t.co/WIbag4OFZR
+Text two: According to the CDC, Paraquat is highly poisonous. Paraquat is a toxic chemical that is widely used as an herbicide (plant killer), primarily for weed and grass control. We are evaluating cases related to Parkinson's disease.  #dangerousproducts https://t.co/dWBzjYdEEA https://t.co/UL0K8NLhv3
+Label: NoEntailment
+Text one: Friends, interested all go to have a look!
+@kentoallnoch @szczygiel11 @ErinLynnKelly @J_GuAV @kquinnny @Hollyyyyyyym @emily23mx @chelseahawks @franckNbeans @graceblomberg https://t.co/5is57BWGw6
+Text two: Friends! Anyone interested? Go and have a look.
+@sowell_alex @KrisieBea @IsaiahHightower @k1shaaa @TweetsSmoke @Bible_Quotes40 @AnnaBeaupre6 @k_perdue @TheBroTv00 @BrennenTaylor https://t.co/n5qEYoHwJu
+Label: Implies
+Total training examples: 855
+Total validation examples: 45
+Total test examples: 100
+Text 1: #narrowgauge photo of the day from the #Harz #Harzer #Schmalspurbahnen at Bahnhof #Schierke going up the #Brocken #WhenWeTravelAgain I'll be back! @NarrowGaugeWrld @RailfanDepot @ReiselandHarz @welterbeimharz @HeritageRailMag 🇬🇧🇪🇺🇩🇪😷👍 https://t.co/EkkIiz253S
+Text 2: #narrowgauge #dailyphoto from the amazing #Harz #Harzer #Schmalspurbahnen at #Schierke bound for the #Brocken in happier times when we could travel @ReiselandHarz @welterbeimharz @NarrowGaugeWrld @ThePhotoHour @RailfanDepot @EuropeByRail @hiddenEurope @EuropeanRailTT 🇬🇧🇩🇪🇪🇺😷👍 https://t.co/BlyJtWOkhH
+Keys           :  ['token_ids', 'padding_mask', 'segment_ids']
+Shape Token Ids :  (2, 128)
+Token Ids       :  [  101  1001  4867 20420  3351  6302  1997  1996  2154  2013  1996  1001
+  5292 15378  1001  5292]
+ Shape Padding Mask     :  (2, 128)
+Padding Mask     :  [ True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True]
+Shape Segment Ids :  (2, 128)
+Segment Ids       :  [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+Traceback (most recent call last):
+  File "/work/classtmp/cjshep/439_keras/MultimodalEntail/main.py", line 406, in <module>
+    keras.utils.plot_model(multimodal_model, show_shapes=True)
+  File "/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/utils/model_visualization.py", line 483, in plot_model
+    raise ImportError(message)
+ImportError: You must install graphviz (see instructions at https://graphviz.gitlab.io/download/) for `plot_model` to work.

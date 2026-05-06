@@ -1,5 +1,10 @@
 # Dataset
 /keras_cache/
+/MultimodalEntail/data/
+/CollabFilterMovie/data/
 
 # Compressed Files
 *.tar.gz
+
+# Large Models
+/MultimodalEntail/Models/

@@ -1,0 +1,38 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1778031662.323432 1680534 gpu_device.cc:2342] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+Text one: Sign up for one of our 5 or 6 day courses, like #FOR500, #FOR572 or #FOR585, and choose from an iPad mini, a Galaxy Tab S5e, or take $300 off.
+
+https://t.co/knpN3xIwoI
+Note: Valid in US only https://t.co/5kIt74v5FB
+Text two: Hurry - offer ends tomorrow! Sign up for one of our 5 or 6 day courses, like #FOR500, #FOR572 or #FOR585, and choose from an iPad mini, a Galaxy Tab S5e, or take $300 off.
+
+https://t.co/knpN3xIwoI
+Note: Valid in US only https://t.co/9IyveqSd68
+Label: NoEntailment
+Text one: #कबीरपरमेश्वर_प्रस्थानदिवस
+After the physical Satyaloka movement from Maghar of Kabir Parmeshwar Ji, both religions (Hindus and Muslims) in Maghar took one sheet and half and half fragrant flowers each at a difference of hundred feet and made a memorable variation which today https://t.co/VFf2zp6nuz
+Text two: #कबीरपरमेश्वर_प्रस्थानदिवस
+When Lord Kabir went back to Satlok (which is at a distance of 16 sankh kos) along with his body. Both the communities, Hindus as well as Muslims, took one bed sheet each and divided the flowers in equal proportion. https://t.co/2IGuPdBDNd
+Label: NoEntailment
+Total training examples: 855
+Total validation examples: 45
+Total test examples: 100
+Text 1: Updated NCAA title odds! Gonzaga leads the way 👇 https://t.co/A5fMmyaKpK
+Text 2: Updated NCAA title odds! Gonzaga has some company at the top 👀 👇 https://t.co/FFTJO9sWO3
+Keys           :  ['token_ids', 'padding_mask', 'segment_ids']
+Shape Token Ids :  (2, 128)
+Token Ids       :  [  101  7172  5803  2516 10238   999 26840  5260  1996  2126   100 16770
+  1024  1013  1013  1056]
+ Shape Padding Mask     :  (2, 128)
+Padding Mask     :  [ True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True]
+Shape Segment Ids :  (2, 128)
+Segment Ids       :  [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+Traceback (most recent call last):
+  File "/work/classtmp/cjshep/439_keras/MultimodalEntail/main.py", line 406, in <module>
+    keras.utils.plot_model(multimodal_model, show_shapes=True)
+  File "/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/utils/model_visualization.py", line 483, in plot_model
+    raise ImportError(message)
+ImportError: You must install graphviz (see instructions at https://graphviz.gitlab.io/download/) for `plot_model` to work.

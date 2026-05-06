@@ -1,0 +1,99 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1778032079.289365 1680879 gpu_device.cc:2342] Cannot dlopen some GPU libraries. Please make sure the missing libraries mentioned above are installed properly if you would like to use GPU. Follow the guide at https://www.tensorflow.org/install/gpu for how to download and setup the required libraries for your platform.
+Skipping registering GPU devices...
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+Text one: $ZM long call 3 weeks ago finished hitting all called targets... 98pts on the equity &amp; 249% on the options and its still going! 🔥🎯🔥🎯🔥
+
+https://t.co/wb99slhrsM
+
+$SPY $QQQ $IWM $AAPL $BA $JD $FB $TSLA $AMZN #stocktrading⁣ #swingtrader #Daytrader #DayTrading #OptionsTrading https://t.co/LTGPAJ8HJI
+Text two: $CSX From last week hitting 3rd target trying for 4th over 5pts of profits already... 
+
+https://t.co/wb99slhrsM
+
+$SPY $QQQ $IWM $AAPL $BA $JD $FB $TSLA $AMZN $TSLA #stocktrading⁣ #swingtrader #Daytrader #DayTrading #OptionsTrading https://t.co/nckxKfkQQd
+Label: NoEntailment
+Text one: Friends, interested all go to have a look!
+@Coffee_Digs @euroterp @meticulist @AshlandEscape @CoffunityApp @AufderheideJohn @genuine_origin @swisswater @tRM14KdFTwiLo3N @tomyan7211 https://t.co/ADaQx8TMm5
+Text two: Friends, interested all go to have a look!
+@OnyxLondonLife @Lorenzo55108513 @laurasteu2 @OctusP @J_Hodges_Assoc @SofiaEllisTeam @MarinaPalmsMIA @sianzhu3 @TeamPrendergast @watergatechess https://t.co/YJ6ko7mUEi
+Label: Contradictory
+Total training examples: 855
+Total validation examples: 45
+Total test examples: 100
+Text 1: N893P, a Robinson R44, is circling over Irwindale at 600 feet, speed 2 MPH, squawking 1200, 0.42 miles from Santa Fe Dam #N893P https://t.co/5129EcbRCV https://t.co/RaKHRUzCbu
+Text 2: N893P, a Robinson R44, is circling over Irwindale at 400 feet, speed 1 MPH, 0.42 miles from Santa Fe Dam #N893P https://t.co/5129EcbRCV https://t.co/wHUV6ijjv3
+Keys           :  ['token_ids', 'padding_mask', 'segment_ids']
+Shape Token Ids :  (2, 128)
+Token Ids       :  [  101  1050  2620  2683  2509  2361  1010  1037  6157  1054 22932  1010
+  2003 18519  2058 17514]
+ Shape Padding Mask     :  (2, 128)
+Padding Mask     :  [ True  True  True  True  True  True  True  True  True  True  True  True
+  True  True  True  True]
+Shape Segment Ids :  (2, 128)
+Segment Ids       :  [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0]
+Model: "functional"
+┏━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)        ┃ Output Shape      ┃    Param # ┃ Connected to      ┃
+┡━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━┩
+│ image_1             │ (None, 128, 128,  │          0 │ -                 │
+│ (InputLayer)        │ 3)                │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ image_2             │ (None, 128, 128,  │          0 │ -                 │
+│ (InputLayer)        │ 3)                │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ padding_mask        │ (None, 256)       │          0 │ -                 │
+│ (InputLayer)        │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ segment_ids         │ (None, 256)       │          0 │ -                 │
+│ (InputLayer)        │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ token_ids           │ (None, 256)       │          0 │ -                 │
+│ (InputLayer)        │                   │            │                   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ vision_encoder      │ (None, 256)       │ 24,679,936 │ image_1[0][0],    │
+│ (Functional)        │                   │            │ image_2[0][0]     │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ text_encoder        │ (None, 256)       │ 109,745,4… │ padding_mask[0][… │
+│ (Functional)        │                   │            │ segment_ids[0][0… │
+│                     │                   │            │ token_ids[0][0]   │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ concatenate_1       │ (None, 512)       │          0 │ vision_encoder[0… │
+│ (Concatenate)       │                   │            │ text_encoder[0][… │
+├─────────────────────┼───────────────────┼────────────┼───────────────────┤
+│ dense_4 (Dense)     │ (None, 3)         │      1,539 │ concatenate_1[0]… │
+└─────────────────────┴───────────────────┴────────────┴───────────────────┘
+ Total params: 134,426,883 (512.80 MB)
+ Trainable params: 1,379,843 (5.26 MB)
+ Non-trainable params: 133,047,040 (507.53 MB)
+/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/models/functional.py:241: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: {'padding_mask': 'padding_mask', 'segment_ids': 'segment_ids', 'token_ids': 'token_ids'}
+Received: inputs=['Tensor(shape=(32, 256))', 'Tensor(shape=(32, 256))', 'Tensor(shape=(32, 256))']
+  warnings.warn(msg)
+/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/models/functional.py:241: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: {'padding_mask': 'padding_mask', 'segment_ids': 'segment_ids', 'token_ids': 'token_ids'}
+Received: inputs=['Tensor(shape=(32, 256))', 'Tensor(shape=(32, 256))', 'Tensor(shape=(32, 256))']
+  warnings.warn(msg)
+[1m 1/27[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m12:52[0m 30s/step - accuracy: 0.1562 - loss: 2.4264[1m 2/27[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m9:27[0m 23s/step - accuracy: 0.3203 - loss: 2.2783 [1m 3/27[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m6:33[0m 16s/step - accuracy: 0.4115 - loss: 2.1768[1m 4/27[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m5:29[0m 14s/step - accuracy: 0.4688 - loss: 2.1259[1m 5/27[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m4:51[0m 13s/step - accuracy: 0.5100 - loss: 2.0740[1m 6/27[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m4:24[0m 13s/step - accuracy: 0.5413 - loss: 2.0259[1m 7/27[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m4:03[0m 12s/step - accuracy: 0.5654 - loss: 2.0111[1m 8/27[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3:46[0m 12s/step - accuracy: 0.5850 - loss: 1.9988[1m 9/27[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m3:30[0m 12s/step - accuracy: 0.6011 - loss: 1.9906[1m10/27[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m3:15[0m 11s/step - accuracy: 0.6144 - loss: 1.9847[1m11/27[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3:03[0m 11s/step - accuracy: 0.6267 - loss: 1.9700[1m12/27[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2:52[0m 12s/step - accuracy: 0.6372 - loss: 1.9580/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/models/functional.py:241: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: {'padding_mask': 'padding_mask', 'segment_ids': 'segment_ids', 'token_ids': 'token_ids'}
+Received: inputs=['Tensor(shape=(23, 256))', 'Tensor(shape=(23, 256))', 'Tensor(shape=(23, 256))']
+  warnings.warn(msg)
+[1m13/27[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m2:47[0m 12s/step - accuracy: 0.6468 - loss: 1.9411[1m14/27[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2:35[0m 12s/step - accuracy: 0.6551 - loss: 1.9270[1m15/27[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2:23[0m 12s/step - accuracy: 0.6625 - loss: 1.9153[1m16/27[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2:10[0m 12s/step - accuracy: 0.6693 - loss: 1.9049[1m17/27[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1:58[0m 12s/step - accuracy: 0.6757 - loss: 1.8939[1m18/27[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1:46[0m 12s/step - accuracy: 0.6815 - loss: 1.8833[1m19/27[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m1:34[0m 12s/step - accuracy: 0.6864 - loss: 1.8773[1m20/27[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m1:22[0m 12s/step - accuracy: 0.6910 - loss: 1.8742[1m21/27[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1:10[0m 12s/step - accuracy: 0.6952 - loss: 1.8716[1m22/27[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m58s[0m 12s/step - accuracy: 0.6990 - loss: 1.8701 [1m23/27[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m47s[0m 12s/step - accuracy: 0.7028 - loss: 1.8666[1m24/27[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m35s[0m 12s/step - accuracy: 0.7061 - loss: 1.8639[1m25/27[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m23s[0m 12s/step - accuracy: 0.7092 - loss: 1.8605[1m26/27[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m11s[0m 12s/step - accuracy: 0.7125 - loss: 1.8549[1m27/27[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 12s/step - accuracy: 0.7155 - loss: 1.8505 /work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/PIL/Image.py:1047: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/models/functional.py:241: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: {'padding_mask': 'padding_mask', 'segment_ids': 'segment_ids', 'token_ids': 'token_ids'}
+Received: inputs=['Tensor(shape=(32, 256))', 'Tensor(shape=(32, 256))', 'Tensor(shape=(32, 256))']
+  warnings.warn(msg)
+/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/models/functional.py:241: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: {'padding_mask': 'padding_mask', 'segment_ids': 'segment_ids', 'token_ids': 'token_ids'}
+Received: inputs=['Tensor(shape=(13, 256))', 'Tensor(shape=(13, 256))', 'Tensor(shape=(13, 256))']
+  warnings.warn(msg)
+[1m27/27[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m361s[0m 13s/step - accuracy: 0.7183 - loss: 1.8464 - val_accuracy: 0.8222 - val_loss: 1.7309
+/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/PIL/Image.py:1047: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[1m1/4[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m56s[0m 19s/step - accuracy: 0.7812 - loss: 1.9565[1m2/4[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m26s[0m 13s/step - accuracy: 0.7969 - loss: 1.9056[1m3/4[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m10s[0m 11s/step - accuracy: 0.8056 - loss: 1.8296/work/classtmp/cjshep/venv/MultiEntail/lib64/python3.9/site-packages/keras/src/models/functional.py:241: UserWarning: The structure of `inputs` doesn't match the expected structure.
+Expected: {'padding_mask': 'padding_mask', 'segment_ids': 'segment_ids', 'token_ids': 'token_ids'}
+Received: inputs=['Tensor(shape=(4, 256))', 'Tensor(shape=(4, 256))', 'Tensor(shape=(4, 256))']
+  warnings.warn(msg)
+[1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 9s/step - accuracy: 0.8092 - loss: 1.8155  [1m4/4[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m47s[0m 9s/step - accuracy: 0.8113 - loss: 1.8070
+Accuracy on the test set: 82.0%.
